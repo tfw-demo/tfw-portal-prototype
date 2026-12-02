@@ -1,0 +1,8 @@
+node_modules
+dist
+*.log
+.DS_Store
+
+# Kept off the public GitHub repository: internal planning notes and local settings.
+CLAUDE.md
+.claude

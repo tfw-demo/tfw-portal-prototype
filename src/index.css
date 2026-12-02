@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/*
+  TFW brand tokens — the ONE place to change colors and fonts.
+  Each color becomes a Tailwind class, e.g. bg-deep-teal, text-lagoon,
+  border-moss, bg-sunray/20 (20% tint).
+*/
+@theme {
+  --color-deep-teal: #14484a; /* primary: headers, nav */
+  --color-lagoon: #008fa4;    /* primary actions, links */
+  --color-lagoon-dark: #00748a; /* darker Lagoon Sea, for readable text and links */
+  --color-moss: #8a9f8f;      /* quiet UI, borders */
+  --color-twilight: #496179;  /* secondary text */
+  --color-sunray: #e0c861;    /* highlights, "needs attention" */
+  --color-coral: #f2b082;     /* warnings, overdue */
+  --color-bayside: #77b593;   /* success, complete */
+  --color-paper: #f6f7f5;     /* page background */
+
+  --font-sans: Avenir, "Nunito Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    /* Projector-friendly: body text never below 16px. */
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-lagoon);
+    outline-offset: 2px;
+  }
+  body {
+    @apply bg-paper font-sans text-deep-teal;
+  }
+}
