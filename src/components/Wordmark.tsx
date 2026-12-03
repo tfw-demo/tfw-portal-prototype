@@ -1,14 +1,12 @@
-// Text wordmark used until a logo file is added at public/tfw-logo.png.
+// The main logo in the top bar. The file is public/tfw-logo.png.
 export default function Wordmark() {
   return (
-    <span className="flex flex-col leading-none">
-      <span className="text-2xl tracking-tight text-deep-teal">
-        <span className="font-normal">the </span>
-        <span className="font-extrabold">Foreword</span>
-      </span>
-      <span className="mt-1 text-base text-twilight">
-        by Terra Education
-      </span>
-    </span>
+    <img
+      src={`${import.meta.env.BASE_URL}tfw-logo.png`}
+      alt="The Foreword by Terra Education"
+      width={2680}
+      height={546}
+      className="h-10 w-auto max-w-none lg:h-14"
+    />
   )
 }

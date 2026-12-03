@@ -8,6 +8,13 @@ export default function About() {
         </h1>
       </header>
       <div className="space-y-4 rounded-2xl border border-moss/30 bg-white p-6 text-lg leading-relaxed text-twilight shadow-sm md:p-8">
+        <img
+          src={`${import.meta.env.BASE_URL}tfw-logo-stacked.png`}
+          alt="The Foreword by Terra Education"
+          width={2701}
+          height={1634}
+          className="mx-auto mb-8 h-auto w-64"
+        />
         <p>
           This is a <strong className="text-deep-teal">concept demo</strong> of a mentor portal for
           The Foreword, Terra Education's online 1:1 mentored research program for teens.

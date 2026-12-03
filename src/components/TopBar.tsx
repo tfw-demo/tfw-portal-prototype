@@ -11,7 +11,7 @@ export default function TopBar({ role }: { role: Role }) {
           <Link to={ROLES[role].home} aria-label="The Foreword home">
             <Wordmark />
           </Link>
-          <span className="hidden rounded-full bg-sunray/30 px-3 py-1 text-base font-semibold text-deep-teal lg:inline">
+          <span className="hidden whitespace-nowrap rounded-full bg-sunray/30 px-3 py-1 text-base font-semibold text-deep-teal xl:inline">
             Prototype · mock data
           </span>
         </div>
